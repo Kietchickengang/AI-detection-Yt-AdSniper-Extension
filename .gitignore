@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.env.*
+venv/
+ENV/
+.venv/
+.venv
+pip-wheel-metadata/
+dist/
+build/
+
+# PyCharm / IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.db3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime
+*.log
+*.tmp
+*.temp
+
+# Samples / data outputs
+trainer/dataset/samples/
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db

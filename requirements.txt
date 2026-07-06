@@ -1,0 +1,4 @@
+python-dotenv
+selenium
+opencv-python
+ultralytics
